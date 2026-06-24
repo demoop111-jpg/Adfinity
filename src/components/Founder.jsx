@@ -1,6 +1,5 @@
-import { motion } from 'framer-motion';
-import { FiInstagram } from 'react-icons/fi';
-import Logo from './Logo';
+import { motion } from "framer-motion";
+import { FiInstagram } from "react-icons/fi";
 
 export default function Founder() {
   return (
@@ -8,8 +7,8 @@ export default function Founder() {
       <div className="container founder-grid">
         <motion.div
           className="founder-image-wrap"
-          initial={{ opacity: 0, filter: 'blur(10px)' }}
-          whileInView={{ opacity: 1, filter: 'blur(0px)' }}
+          initial={{ opacity: 0, filter: "blur(10px)" }}
+          whileInView={{ opacity: 1, filter: "blur(0px)" }}
           viewport={{ once: true, amount: 0.4 }}
           transition={{ duration: 0.9 }}
         >
@@ -17,7 +16,6 @@ export default function Founder() {
             src="https://images.unsplash.com/photo-1593642634367-d91a135587b5?q=80&w=900&auto=format&fit=crop"
             alt="Shikhar Vithlani, founder of Adfinity AI"
           />
-          <div className="founder-logo-overlay"><Logo size="sm" /></div>
         </motion.div>
 
         <motion.div
@@ -28,22 +26,28 @@ export default function Founder() {
           transition={{ duration: 0.7 }}
         >
           <span className="eyebrow">FOUNDER</span>
-          <h2>Built By A Creator,<br />For Creators &amp; Brands.</h2>
+          <h2>
+            Built By A Creator,
+            <br />
+            For Creators &amp; Brands.
+          </h2>
           <p>
-            Hi, I'm Shikhar Vithlani, founder of Adfinity AI. I started this agency to help brands get premium,
-            attention-grabbing ad creatives without the cost and delays of traditional production.
+            Hi, I'm Shikhar Vithlani, founder of Adfinity AI. I started this
+            agency to help brands get premium, attention-grabbing ad creatives
+            without the cost and delays of traditional production.
           </p>
           <p>
-            Using the latest AI tools combined with strong storytelling and brand strategy, I help D2C, beauty,
-            fashion, and FMCG brands create ads that build trust and convert.
+            Using the latest AI tools combined with strong storytelling and
+            brand strategy, I help D2C, beauty, fashion, and FMCG brands create
+            ads that build trust and convert.
           </p>
 
           <motion.a
-            href="https://instagram.com"
+            href="https://www.instagram.com/adfinity.ai"
             target="_blank"
             rel="noreferrer"
             className="founder-cta glass-card"
-            whileHover={{ y: -4, boxShadow: '0 0 32px rgba(53,162,255,0.4)' }}
+            whileHover={{ y: -4, boxShadow: "0 0 32px rgba(53,162,255,0.4)" }}
           >
             <FiInstagram size={22} />
             <div>

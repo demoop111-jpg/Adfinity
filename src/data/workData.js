@@ -4,30 +4,35 @@ export const heroCards = [
     title: 'Desi Ghani Brand Film',
     category: 'FMCG · Brand Film',
     image: 'https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?q=80&w=800&auto=format&fit=crop',
+    video: '/videos/desi-ghani.mp4',
   },
   {
     id: 2,
     title: 'Gopal Hyper Motion',
     category: 'FMCG · Hyper Motion',
     image: 'https://images.unsplash.com/photo-1606312619070-d48b4c652a52?q=80&w=900&auto=format&fit=crop',
+    video: '/videos/gopal-motion.mp4',
   },
   {
     id: 3,
     title: 'Lipstick UGC Ad',
     category: 'Beauty · UGC Ad',
     image: 'https://images.unsplash.com/photo-1586495777744-4413f21062fa?q=80&w=900&auto=format&fit=crop',
+    video: '/videos/lipstick-ad.mp4',
   },
   {
     id: 4,
     title: 'Jewellery Ad',
     category: 'Jewellery · Product Ad',
     image: 'https://images.unsplash.com/photo-1611591437281-460bfbe1220a?q=80&w=800&auto=format&fit=crop',
+    video: '/videos/jewellery-ad.mp4',
   },
   {
     id: 5,
     title: 'Fashion Campaign',
     category: 'Fashion · UGC Ad',
     image: 'https://images.unsplash.com/photo-1490481651871-ab68de25d43d?q=80&w=800&auto=format&fit=crop',
+    video: '/videos/fashion-campaign.mp4',
   },
 ];
 

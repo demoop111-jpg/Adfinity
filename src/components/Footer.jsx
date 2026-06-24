@@ -1,6 +1,6 @@
-import { FiInstagram, FiMail } from 'react-icons/fi';
-import { FaWhatsapp } from 'react-icons/fa';
-import Logo from './Logo';
+import { FiInstagram, FiMail } from "react-icons/fi";
+import { FaWhatsapp } from "react-icons/fa";
+import Logo from "./Logo";
 
 export default function Footer() {
   return (
@@ -22,15 +22,27 @@ export default function Footer() {
 
         <div className="footer-col">
           <h5>Connect</h5>
-          <a href="https://instagram.com" target="_blank" rel="noreferrer"><FiInstagram /> Instagram</a>
-          <a href="https://wa.me/919876543210" target="_blank" rel="noreferrer"><FaWhatsapp /> WhatsApp</a>
-          <a href="mailto:adfinityai.ads@gmail.com"><FiMail /> Email</a>
+          <a
+            href="https://www.instagram.com/adfinity.ai"
+            target="_blank"
+            rel="noreferrer"
+          >
+            <FiInstagram /> Instagram
+          </a>
+          <a href="https://wa.me/918156008800" target="_blank" rel="noreferrer">
+            <FaWhatsapp /> WhatsApp
+          </a>
+          <a href="mailto:adfinity.ai.ads@gmail.com">
+            <FiMail /> Email
+          </a>
         </div>
 
         <div className="footer-col">
           <h5>Contact</h5>
-          <a href="mailto:adfinityai.ads@gmail.com">adfinityai.ads@gmail.com</a>
-          <a href="https://wa.me/919876543210">+91 98765 43210</a>
+          <a href="mailto:adfinity.ai.ads@gmail.com">
+            adfinity.ai.ads@gmail.com
+          </a>
+          <a href="https://wa.me/918156008800">+91 81560 08800</a>
         </div>
       </div>
 
