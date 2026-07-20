@@ -1,5 +1,4 @@
 import { motion } from "framer-motion";
-import { FiPlay } from "react-icons/fi";
 import { heroCards } from "../data/workData";
 
 const fadeUp = {
@@ -70,7 +69,7 @@ export default function Hero() {
             </a>
           </motion.div>
 
-          <motion.div
+          {/* <motion.div
             className="hero-trusted"
             custom={4}
             variants={fadeUp}
@@ -86,10 +85,10 @@ export default function Hero() {
               <span>VELORA</span>
               <span>BEAUTÉ LAB</span>
             </div>
-          </motion.div>
+          </motion.div> */}
         </div>
 
-        <div className="hero-right hero-video-showcase">
+        {/* <div className="hero-right hero-video-showcase">
           <div className="hero-showcase-glow hero-showcase-glow-top" />
           <div className="hero-showcase-glow hero-showcase-glow-bottom" />
 
@@ -122,7 +121,11 @@ export default function Hero() {
             }}
             whileHover={{ y: -10, scale: 1.02 }}
           >
-            <img src={heroCards[0].image} alt={heroCards[0].title} loading="lazy" />
+            <img
+              src={heroCards[0].image}
+              alt={heroCards[0].title}
+              loading="lazy"
+            />
             <div className="hero-phone-overlay" />
             <button
               className="hero-phone-play pulse"
@@ -131,6 +134,60 @@ export default function Hero() {
               <FiPlay />
             </button>
           </motion.div>
+
+          <div className="hero-center-videos">
+            {heroCards.slice(0, 2).map((card, i) => (
+              <motion.div
+                key={card.id}
+                className="hero-landscape-card"
+                initial={{ opacity: 0, scale: 0.9, y: 20 }}
+                animate={{ opacity: 1, scale: 1, y: 0 }}
+                transition={{
+                  delay: 0.25 + i * 0.15,
+                  duration: 0.75,
+                  ease: [0.2, 0.8, 0.2, 1],
+                }}
+                whileHover={{ y: -5, scale: 1.02 }}
+              >
+                <video
+                  src={card.video}
+                  poster={card.image}
+                  controls
+                  playsInline
+                  preload="metadata"
+                />
+              </motion.div>
+            ))}
+          </div>
+        </div> */}
+
+        <div className="hero-right hero-reels-grid">
+          {heroCards.slice(0, 4).map((card, i) => (
+            <motion.div
+              key={card.id}
+              className="hero-reel-card"
+              initial={{ opacity: 0, scale: 0.9, y: 25 }}
+              animate={{ opacity: 1, scale: 1, y: 0 }}
+              transition={{
+                delay: 0.25 + i * 0.12,
+                duration: 0.7,
+                ease: [0.2, 0.8, 0.2, 1],
+              }}
+              whileHover={{ y: -6, scale: 1.02 }}
+            >
+              <video
+                src={card.video}
+                autoPlay
+                muted
+                loop
+                playsInline
+                preload="auto"
+                controls={false}
+                disablePictureInPicture
+                disableRemotePlayback
+              />
+            </motion.div>
+          ))}
         </div>
       </div>
     </section>
