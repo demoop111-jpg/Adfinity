@@ -17,34 +17,34 @@ import { useEffect } from "react";
 export default function App() {
   useLenis();
 
-  // useEffect(() => {
-  //   const disableRightClick = (event) => {
-  //     event.preventDefault();
-  //   };
+  useEffect(() => {
+    const disableRightClick = (event) => {
+      event.preventDefault();
+    };
 
-  //   const disableInspectShortcuts = (event) => {
-  //     const key = event.key.toUpperCase();
+    const disableInspectShortcuts = (event) => {
+      const key = event.key.toUpperCase();
 
-  //     const blocked =
-  //       event.key === "F12" ||
-  //       (event.ctrlKey && event.shiftKey && ["I", "J", "C"].includes(key)) ||
-  //       (event.metaKey && event.altKey && ["I", "J", "C"].includes(key)) ||
-  //       ((event.ctrlKey || event.metaKey) && key === "U");
+      const blocked =
+        event.key === "F12" ||
+        (event.ctrlKey && event.shiftKey && ["I", "J", "C"].includes(key)) ||
+        (event.metaKey && event.altKey && ["I", "J", "C"].includes(key)) ||
+        ((event.ctrlKey || event.metaKey) && key === "U");
 
-  //     if (blocked) {
-  //       event.preventDefault();
-  //       event.stopPropagation();
-  //     }
-  //   };
+      if (blocked) {
+        event.preventDefault();
+        event.stopPropagation();
+      }
+    };
 
-  //   document.addEventListener("contextmenu", disableRightClick);
-  //   document.addEventListener("keydown", disableInspectShortcuts);
+    document.addEventListener("contextmenu", disableRightClick);
+    document.addEventListener("keydown", disableInspectShortcuts);
 
-  //   return () => {
-  //     document.removeEventListener("contextmenu", disableRightClick);
-  //     document.removeEventListener("keydown", disableInspectShortcuts);
-  //   };
-  // }, []);
+    return () => {
+      document.removeEventListener("contextmenu", disableRightClick);
+      document.removeEventListener("keydown", disableInspectShortcuts);
+    };
+  }, []);
 
   return (
     <>
