@@ -13,7 +13,7 @@ export default function Founder() {
           transition={{ duration: 0.9 }}
         >
           <img
-            src="https://images.unsplash.com/photo-1593642634367-d91a135587b5?q=80&w=900&auto=format&fit=crop"
+            src="/Shikhar.jpeg"
             alt="Shikhar Vithlani, founder of Adfinity AI"
           />
         </motion.div>
