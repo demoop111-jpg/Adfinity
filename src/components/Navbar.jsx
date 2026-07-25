@@ -1,9 +1,9 @@
-import { useState, useEffect } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
-import { HiMenu, HiX } from 'react-icons/hi';
-import Logo from './Logo';
+import { useState, useEffect } from "react";
+import { motion, AnimatePresence } from "framer-motion";
+import { HiMenu, HiX } from "react-icons/hi";
+import Logo from "./Logo";
 
-const links = ['Work', 'Services', 'About', 'Process', 'Reviews', 'Contact'];
+const links = ["Work", "Services", "About", "Process", "Reviews", "Contact"];
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
@@ -11,19 +11,21 @@ export default function Navbar() {
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 30);
-    window.addEventListener('scroll', onScroll);
-    return () => window.removeEventListener('scroll', onScroll);
+    window.addEventListener("scroll", onScroll);
+    return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
   return (
     <motion.header
-      className={`navbar ${scrolled ? 'navbar-scrolled' : ''}`}
+      className={`navbar ${scrolled ? "navbar-scrolled" : ""}`}
       initial={{ y: -90, opacity: 0 }}
       animate={{ y: 0, opacity: 1 }}
       transition={{ duration: 0.7, ease: [0.2, 0.8, 0.2, 1] }}
     >
       <div className="container navbar-inner">
-        <a href="#home"><Logo size="sm" /></a>
+        <a href="#home">
+          <Logo size="sm" />
+        </a>
 
         <nav className="navbar-links">
           {links.map((link, i) => (
@@ -39,9 +41,18 @@ export default function Navbar() {
           ))}
         </nav>
 
-        <a href="#contact" className="btn btn-primary navbar-cta">Get a Free Quote</a>
+        <a
+          href="mailto:adfinity.ai.ads@gmail.com"
+          className="btn btn-primary navbar-cta"
+        >
+          Get a Free Quote
+        </a>
 
-        <button className="navbar-burger" onClick={() => setOpen(true)} aria-label="Open menu">
+        <button
+          className="navbar-burger"
+          onClick={() => setOpen(true)}
+          aria-label="Open menu"
+        >
           <HiMenu size={26} />
         </button>
       </div>
@@ -56,12 +67,16 @@ export default function Navbar() {
           >
             <motion.div
               className="mobile-menu-panel"
-              initial={{ x: '100%' }}
+              initial={{ x: "100%" }}
               animate={{ x: 0 }}
-              exit={{ x: '100%' }}
+              exit={{ x: "100%" }}
               transition={{ duration: 0.4, ease: [0.2, 0.8, 0.2, 1] }}
             >
-              <button className="mobile-menu-close" onClick={() => setOpen(false)} aria-label="Close menu">
+              <button
+                className="mobile-menu-close"
+                onClick={() => setOpen(false)}
+                aria-label="Close menu"
+              >
                 <HiX size={26} />
               </button>
               {links.map((link, i) => (
@@ -76,7 +91,13 @@ export default function Navbar() {
                   {link}
                 </motion.a>
               ))}
-              <a href="#contact" className="btn btn-primary" onClick={() => setOpen(false)}>Get a Free Quote</a>
+              <a
+                href="mailto:adfinity.ai.ads@gmail.com"
+                className="btn btn-primary"
+                onClick={() => setOpen(false)}
+              >
+                Get a Free Quote
+              </a>
             </motion.div>
           </motion.div>
         )}
